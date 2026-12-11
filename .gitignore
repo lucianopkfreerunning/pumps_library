@@ -1,0 +1,10 @@
+# Archivos temporales de Python y compilación
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Ignorar los datos intermedios pesados y PDFs dentro de protocol/
+protocol/Bombas/Bell_and_Gossett/datos/
+protocol/*.pdf
